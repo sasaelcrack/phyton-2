@@ -1,0 +1,1 @@
+#validacion de correo electronico crear un programa que pida al usuario ingresar un correo electronico y verifique que contengan los caracteres "@" y "." en posiciones validas mostrar mensajes apropiados indicando si el correo tiene un formato basico correcto o si presenta errores 
